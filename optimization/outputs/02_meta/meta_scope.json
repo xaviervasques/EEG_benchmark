@@ -1,0 +1,6 @@
+{
+  "metric": "balanced_accuracy",
+  "n_meta_rows": 334,
+  "n_unique_subjects": 164,
+  "n_feature_columns": 116
+}
